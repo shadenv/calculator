@@ -6,17 +6,23 @@ body{
 #Parent{
   padding-left: 20px;
   padding-top: 50px;
-  border-radius: 2%;
+  border-radius: 20px;
   border-style: solid;
   background-color: black;
 width: 300px;
 height: 450px;
 }
 #display{
-  width: 280px;
+  width: 260px;
   height: 50px;
-  background-color: grey;
-  color: black;
+  background-color: #0a0a0a;
+  color: white;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  font-size: 25px;
+font-weight: bold;
+font-family: monospace;
 }
 #buttons{
   display: flex;
@@ -26,44 +32,47 @@ height: 450px;
   padding-top: 40px;
   width: 280px;
   height:320px;
+  font-weight: bold;
+  font-family: monospace;
+  font-size: 130%;
 }
 .btn{
   display: flex;
   justify-content: center;
   align-content: center;
-  width: 20%;
-  height: 20%;
-  padding-left: 2px;
+  width: 24%;
+  height: 21%;
   align-items: center;
   background-color: #303030;
   border-radius: 25%;
   border-style: solid;
   border-color: black;
   border-width: thick;
+  color: white;
 }
 .btnn{
   display: flex;
   justify-content: center;
   align-content: center;
-  width: 20%;
-  height: 20%;
-  padding-left: 2px;
+  width: 24%;
+  height: 21%;
   align-items: center;
   background-color: #616161;
   border-radius: 25%;
   border-style: solid;
   border-color: black;
   border-width: thick;
+  color: white;
 }
 .btny{
   display: flex;
   justify-content: center;
   align-content: center;
   align-items: center;
-  width: 20%;
-  height: 20%;
-  padding-left: 2px;
+  width: 24%;
+  height: 21%;
   background-color: #A85F00;
+  color: white;
   border-radius: 25%;
   border-style: solid;
   border-color: black;

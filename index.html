@@ -8,30 +8,30 @@
   <body>
 <div id="Parent">
 
-<div id="display"></div>
+<div id="display">0</div>
 
   <div id="buttons">
 
-  <div class="btnn">del</div>
-  <div class="btnn">Clear</div>
-  <div class="btnn">%</div>
-  <div class="btny">\</div>
-  <div class="btn">7</div>
-  <div class="btn">8</div>
-  <div class="btn">9</div>
-  <div class="btny">*</div>
-  <div class="btn">4</div>
-  <div class="btn">5</div>
-  <div class="btn">6</div>
-  <div class="btny">-</div>
-  <div class="btn">1</div>
-  <div class="btn">2</div>
-  <div class="btn">3</div>
-  <div class="btny">+</div>
-  <div class="btn">bl</div>
-  <div class="btn">0</div>
-  <div class="btn">.</div>
-  <div class="btny">=</div>
+  <button class="btnn" onclick="">del</button>
+  <button class="btnn" onclick="clearCalculator()">Clear</button>
+  <button class="btnn" onclick="percentage('%')">%</button>
+  <button class="btny" onclick="handleOperator('/')">/</button>
+  <button class="btn" onclick="inputDigit('7')">7</button>
+  <button class="btn" onclick="inputDigit('8')">8</button>
+  <button class="btn" onclick="inputDigit('9')">9</button>
+  <button class="btny" onclick="handleOperator('*')">*</button>
+  <button class="btn" onclick="inputDigit('4')">4</button>
+  <button class="btn" onclick="inputDigit('5')">5</button>
+  <button class="btn" onclick="inputDigit('6')">6</button>
+  <button class="btny" onclick="handleOperator('-')">-</button>
+  <button class="btn" onclick="inputDigit('1')">1</button>
+  <button class="btn" onclick="inputDigit('2')">2</button>
+  <button class="btn" onclick="inputDigit('3')">3</button>
+  <button class="btny" onclick="handleOperator('+')">+</button>
+  <button class="btn">SHAD</button>
+  <button class="btn" onclick="inputDigit('0')">0</button>
+  <button class="btn" onclick="inputDigit('.')">.</button>
+  <button class="btny" onclick="handleEqual()">=</button>
 
 </div>
 
