@@ -1,6 +1,17 @@
 body{
   display: flex;
+  flex-direction: column;
   justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+}
+
+.topnote{
+  font-size: 20px;
+  font-family: monospace;
+  font-weight: bolder;
+  padding-bottom: 30px;
 }
 
 #Parent{
@@ -49,6 +60,7 @@ font-family: monospace;
   border-color: black;
   border-width: thick;
   color: white;
+  cursor: pointer;
 }
 .btnn{
   display: flex;
@@ -63,8 +75,10 @@ font-family: monospace;
   border-color: black;
   border-width: thick;
   color: white;
+  cursor: pointer;
 }
 .btny{
+  cursor: pointer;
   display: flex;
   justify-content: center;
   align-content: center;
@@ -85,3 +99,6 @@ font-family: monospace;
 }.btnn:hover{
   opacity: 50%;
 }
+.btn:active{background-color: black;}
+.btny:active{background-color: black;}
+.btnn:active{background-color: black;}
